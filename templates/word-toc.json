@@ -1,0 +1,10 @@
+{
+  "file": "report.docx",
+  "commands": [
+    {"command": "insert.pageBreak"},
+    {"command": "caret.docStart"},
+    {"command": "references.toc", "params": {"levels": 3, "title": "目录", "pageNumbers": true, "rightAlign": true, "tabLeader": "dot", "hyperlinks": true}},
+    {"command": "insert.pageNumber", "params": {"position": "bottom", "align": "center", "format": "x of y"}}
+  ],
+  "save": ["report-toc.docx", "report-toc.pdf"]
+}

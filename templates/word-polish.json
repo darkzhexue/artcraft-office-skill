@@ -1,0 +1,20 @@
+{
+  "file": "report.docx",
+  "commands": [
+    {"command": "caret.docStart"},
+    {"command": "text.insert", "params": {"text": "2026 年第一季度经营分析报告\n财务与运营联合发布\n\n数据部 · 2026 年 4 月", "paragraphs": true}},
+    {"command": "insert.pageBreak"},
+    {"command": "edit.goto", "params": {"paragraph": 1}},
+    {"command": "select.paragraph"},
+    {"command": "para.style", "params": {"style": "Title"}},
+    {"command": "edit.goto", "params": {"paragraph": 2}},
+    {"command": "select.paragraph"},
+    {"command": "para.style", "params": {"style": "Subtitle"}},
+    {"command": "edit.goto", "params": {"paragraph": 4}},
+    {"command": "select.paragraph"},
+    {"command": "para.style", "params": {"style": "Normal"}},
+    {"command": "insert.header", "params": {"text": "内部资料 · 请勿外传"}},
+    {"command": "insert.pageNumber", "params": {"position": "bottom", "align": "center", "format": "x of y"}}
+  ],
+  "save": ["report-final.docx", "report-final.pdf"]
+}

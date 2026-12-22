@@ -1,0 +1,9 @@
+[
+  {"tool": "doc_open", "args": {"path": "E:/work/in.pdf"}},
+  {"tool": "doc_info", "args": {"doc": 1}},
+  {"tool": "doc_watermark", "args": {"doc": 1, "text": "CONFIDENTIAL", "color": "C00000", "opacity": 0.15, "rotation": 45, "behind": true}},
+  {"tool": "doc_header_footer", "args": {"doc": 1, "header_right": "Internal Use Only", "footer_center": "Page <<1>> of <<n>>", "font_size": 9, "color": "#666666"}},
+  {"tool": "doc_hidden_info", "args": {"doc": 1}},
+  {"tool": "doc_audit_redactions", "args": {"doc": 1}},
+  {"tool": "doc_save", "args": {"doc": 1, "path": "E:/work/styled.pdf"}}
+]
